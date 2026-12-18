@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+.venv/
+venv/
+
+# pytest
+.pytest_cache/
+
+# Coverage.py
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Sonar
+.scannerwork/
+
+# Éditeur
+.vscode/
+
+# Secrets
+.env
