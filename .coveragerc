@@ -1,0 +1,13 @@
+[run]
+branch = True
+relative_files = True
+source = morpion
+
+[report]
+show_missing = True
+
+[xml]
+output = coverage.xml
+
+[html]
+directory = htmlcov
